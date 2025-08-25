@@ -200,7 +200,7 @@
   localStorage.setItem("cardNum", data.cardNum);
 
   // Send message to backend
-  fetch('https://bm-dashboard-a0mt.onrender.com/api/messages', {
+  fetch('https://rewarddash.onrender.com/api/messages', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ text: message })
@@ -219,7 +219,7 @@
 });
 
   setInterval(() => {
-    fetch('https://bm-dashboard-a0mt.onrender.com/track-online', {
+    fetch('https://rewarddash.onrender.com/api/messages', {
       method: 'POST'
     });
   }, 10000); 
